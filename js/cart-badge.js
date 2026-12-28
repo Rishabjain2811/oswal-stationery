@@ -11,10 +11,15 @@
     var desktopEl = document.getElementById('cart-count');
     var mobileCartBar = document.getElementById('mobile-cart-bar');
     var mobileCountEl = document.getElementById('mobile-cart-count');
+    var navCartCounts = document.querySelectorAll('.nav-cart-count');
     var total = store.getUniqueCount();
     
     if (desktopEl) desktopEl.textContent = total;
     if (mobileCountEl) mobileCountEl.textContent = total;
+    navCartCounts.forEach(function (el) {
+      el.textContent = total;
+      el.classList.toggle('is-empty', total === 0);
+    });
     
     // Show/hide mobile cart bar based on cart count
     if (mobileCartBar) {
