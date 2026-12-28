@@ -157,6 +157,11 @@
       '</button>' +
       '<div class="nav-search-results" id="nav-search-results" hidden></div>' +
       '</form>';
+    var navbar = navLinks.closest('.navbar');
+    if (navbar && navbar.classList.contains('home-hero-nav') && global.innerWidth > 768) {
+      navbar.appendChild(item);
+      return;
+    }
     var cartItem = navLinks.querySelector('.cart-link');
     var insertBefore = cartItem ? cartItem.closest('li') : null;
     navLinks.insertBefore(item, insertBefore);
@@ -444,4 +449,3 @@
     init();
   }
 })(typeof window !== 'undefined' ? window : this);
- 
