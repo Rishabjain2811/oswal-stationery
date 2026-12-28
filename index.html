@@ -292,13 +292,38 @@
         <span id="cart-count">0</span>
       </a></li>
     </ul>
+    <div class="desktop-nav-center" aria-label="Primary navigation">
+      <a href="index.html#about">About</a>
+      <a href="index.html#products">Products</a>
+      <a href="cart.html" class="nav-cart-link"><span class="nav-cart-label">Cart<span class="nav-cart-count is-empty">0</span></span></a>
+      <a href="links.html">Contact</a>
+    </div>
+    <div class="desktop-nav-actions" aria-label="Site actions">
+      <button class="desktop-search-button" type="button" aria-label="Search products" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="16.2" y1="16.2" x2="21" y2="21"></line>
+        </svg>
+      </button>
+      <a class="desktop-cart-button" href="cart.html" aria-label="Shopping cart">
+        <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <span class="desktop-cart-count">0</span>
+      </a>
+    </div>
   </nav>
   <header class="hero-section" id="home">
+    <video class="oswal-hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+      <source src="oswalmobilevideo.mp4" media="(max-width: 768px)" type="video/mp4">
+      <source src="oswalvideo.mp4" media="(min-width: 769px)" type="video/mp4">
+    </video>
+    <div class="hero-black-overlay" aria-hidden="true"></div>
     <div class="hero-content">
-      <picture class="hero-feature-picture">
-        <source media="(max-width: 768px)" srcset="hero1.jpg?v=2">
-        <img class="hero-feature-image" src="heropc.png" alt="" fetchpriority="high">
-      </picture>
+      <p class="desktop-hero-location"></p>
+      <p class="desktop-hero-text">BEST IN FILES AND FOLDERS</p>
     </div>
     <section class="mobile-search-section" id="mobile-search">
       <div class="mobile-search-container">
@@ -316,6 +341,12 @@
       <span class="mobile-scroll-cue" aria-hidden="true">⌄</span>
     </section>
   </header>
+  <nav class="mobile-bottom-nav" aria-label="Mobile hero navigation">
+    <a href="index.html#about">About</a>
+    <a href="index.html#products">Products</a>
+    <a href="cart.html" class="nav-cart-link"><span class="nav-cart-label">Cart<span class="nav-cart-count is-empty">0</span></span></a>
+    <a href="links.html">Contact</a>
+  </nav>
   
   <section class="featured-section" id="featured">
     <h2 class="section-title">Featured Products<img src="" alt=""></h2>
@@ -584,15 +615,6 @@
     </svg>
   </a>
   
-  <div class="mobile-cart-bar" id="mobile-cart-bar">
-    <div class="mobile-cart-info">
-      <span class="mobile-cart-icon">🛒</span>
-      <span class="mobile-cart-text">Cart</span>
-      <span class="mobile-cart-count" id="mobile-cart-count">0</span>
-    </div>
-    <a href="cart.html" class="mobile-cart-view-btn">View Cart</a>
-  </div>
-  
   <script src="js/cart-store.js"></script>
   <script src="js/cart-badge.js"></script>
   <script src="js/search-index.js"></script>
@@ -738,6 +760,52 @@
           if (dropdown) dropdown.classList.remove('dropdown-open');
         }
       }); 
+
+      if (window.innerWidth > 768 && homeNav) {
+        var desktopSearchButton = homeNav.querySelector('.desktop-search-button');
+        var desktopCartCount = homeNav.querySelector('.desktop-cart-count');
+        var existingCartCount = document.getElementById('cart-count');
+
+        if (desktopSearchButton) {
+          desktopSearchButton.addEventListener('click', function () {
+            var isOpen = homeNav.classList.toggle('search-open');
+            desktopSearchButton.setAttribute('aria-expanded', String(isOpen));
+            if (isOpen) {
+              var searchInput = homeNav.querySelector('#nav-search-input');
+              if (searchInput) window.setTimeout(function () { searchInput.focus(); }, 0);
+            }
+          });
+        }
+
+        function syncDesktopCartCount() {
+          if (!desktopCartCount) return;
+          desktopCartCount.textContent = existingCartCount ? existingCartCount.textContent : '0';
+        }
+
+        syncDesktopCartCount();
+        if (existingCartCount) {
+          new MutationObserver(syncDesktopCartCount).observe(existingCartCount, {
+            childList: true,
+            characterData: true,
+            subtree: true
+          });
+        }
+
+        document.addEventListener('click', function (event) {
+          if (!homeNav.contains(event.target) && homeNav.classList.contains('search-open')) {
+            homeNav.classList.remove('search-open');
+            desktopSearchButton.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && homeNav.classList.contains('search-open')) {
+            homeNav.classList.remove('search-open');
+            desktopSearchButton.setAttribute('aria-expanded', 'false');
+            desktopSearchButton.focus();
+          }
+        });
+      }
     });
   </script>
 </body>
