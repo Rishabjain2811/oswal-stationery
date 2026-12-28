@@ -2217,7 +2217,7 @@
       "image": "Mesh.png",
       "imageClass": "product-image-large"
     },
-    "staticUrl": "product-.html"
+    "staticUrl": "product-mesh-zipper-bags.html"
   },
   {
     "key": "paper-board-files.html::53",
@@ -4121,7 +4121,7 @@
       "image": "Satin.png",
       "imageClass": "product-image-large"
     },
-    "staticUrl": "product-zipper-bag-series-.html"
+    "staticUrl": "product-satin-zipper-bags.html"
   },
   {
     "key": "sheet-protectors.html::8",
@@ -4880,7 +4880,7 @@
         return entries[i];
       }
     }
-    return null;  
+    return null;
   }
 
   global.OswalProductRegistry = {

@@ -1,127 +1,40 @@
-#!/usr/bin/env python3
-"""
-Generate unique URL mapping based on Item Codes from product-registry.js.
-Strategy:
-- If Item Code is unique: product-CL10.html
-- If Item Code repeats: append category slug: product-report-cover-files-CL10.html
-- If still collision: append numeric ID: product-report-cover-files-CL10-48.html
-"""
-
-import re
+"""Add stable paths for new products. Preserve all previously published URLs."""
 import json
+import os
+import re
 from pathlib import Path
-from collections import defaultdict
 
-# Read product-registry.js
-registry_path = Path(r'c:\Users\Risha\ogsnew\js\product-registry.js')
-with open(registry_path, 'r', encoding='utf-8') as f:
-    registry_content = f.read()
+from build_search_index import build_registry_entries
 
-# Extract the array from the JS file
-match = re.search(r'var\s+entries\s*=\s*\[(.*?)\];', registry_content, re.DOTALL)
-if not match:
-    print("Could not find entries array")
-    exit(1)
 
-array_content = '[' + match.group(1) + ']'
+def main():
+    os.chdir(Path(__file__).resolve().parent)
+    path = Path("url-mapping.json")
+    mapping = json.loads(path.read_text(encoding="utf-8"))
+    entries = build_registry_entries()
+    retired = mapping.keys() - {entry["key"] for entry in entries}
+    if retired:
+        raise ValueError(f"Plan redirects before removing products: {sorted(retired)}")
+    reserved = {item["url"].lower() for item in mapping.values()}
+    reserved.update(p.name.lower() for p in Path(".").glob("product-*.html"))
+    for entry in entries:
+        if entry["key"] in mapping:
+            continue
+        item = entry["product"]
+        codes = item["specs"].get("itemCode", [])
+        code = next((c.strip() for c in codes if c.strip()), "")
+        slug = re.sub("[^A-Za-z0-9-]+", "-", code or item["name"]).strip("-")
+        category = Path(entry["page"]).stem
+        for suffix in (slug, f"{category}-{slug}", f"{category}-{slug}-{item['id']}"):
+            candidate = f"product-{suffix}.html"
+            if suffix and candidate.lower() not in reserved:
+                break
+        else:
+            raise ValueError(f"Assign a unique URL for {entry['key']}")
+        mapping[entry["key"]] = dict(url=candidate, item_code=code, category_slug=category, product_id=item["id"])
+        reserved.add(candidate.lower())
+    path.write_text(json.dumps(mapping, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-# Parse as JSON
-try:
-    entries = json.loads(array_content)
-except json.JSONDecodeError as e:
-    print(f"JSON parse error: {e}")
-    exit(1)
 
-print(f"Found {len(entries)} products in registry")
-
-# Sanitize item code for URL
-def sanitize_for_url(text):
-    # Remove special characters, replace spaces with hyphens
-    sanitized = re.sub(r'[^\w\s-]', '', text)
-    sanitized = re.sub(r'\s+', '-', sanitized)
-    return sanitized
-
-# Generate unique URL
-def generate_unique_url(item_code, category_slug, product_id, used_urls):
-    # Try simple item code URL first
-    simple_url = f"product-{sanitize_for_url(item_code)}.html"
-    if simple_url not in used_urls:
-        return simple_url
-    
-    # Try with category slug
-    category_url = f"product-{category_slug}-{sanitize_for_url(item_code)}.html"
-    if category_url not in used_urls:
-        return category_url
-    
-    # Fall back to numeric ID
-    numeric_url = f"product-{category_slug}-{sanitize_for_url(item_code)}-{product_id}.html"
-    return numeric_url
-
-# Generate URL mapping from registry entries
-url_mapping = {}
-used_urls = set()
-item_code_to_products = defaultdict(list)
-
-for entry in entries:
-    page = entry['page']
-    category = entry['category']
-    product = entry['product']
-    product_id = product['id']
-    
-    # Extract item code from specs
-    item_codes = []
-    if product.get('specs') and product['specs'].get('itemCode'):
-        item_codes = product['specs']['itemCode']
-    
-    primary_item_code = item_codes[0] if item_codes else f"product-{product_id}"
-    
-    # Generate category slug from page name
-    category_slug = page.replace('.html', '').replace('-', '-')
-    
-    # Generate unique URL
-    url = generate_unique_url(primary_item_code, category_slug, product_id, used_urls)
-    
-    # Mark URL as used
-    used_urls.add(url)
-    
-    # Store mapping
-    key = f"{page}::{product_id}"
-    url_mapping[key] = {
-        'url': url,
-        'item_code': primary_item_code,
-        'category_slug': category_slug,
-        'product_id': product_id
-    }
-    
-    # Track duplicates
-    if primary_item_code:
-        item_code_to_products[primary_item_code].append({
-            'category': category,
-            'id': product_id,
-            'url': url
-        }) 
-
-# Save mapping to JSON.
-with open(r'c:\Users\Risha\ogsnew\url-mapping.json', 'w', encoding='utf-8') as f:
-    json.dump(url_mapping, f, indent=2)
-
-print("=" * 80)
-print("URL MAPPING GENERATION")
-print("=" * 80)
-print(f"\nTotal products: {len(entries)}")
-print(f"Unique URLs generated: {len(used_urls)}")
-print(f"Duplicate Item Codes handled: {len([c for c, prods in item_code_to_products.items() if len(prods) > 1])}")
-
-# Show examples of how duplicates were handled
-print("\nExamples of duplicate Item Code handling:")
-print("-" * 80)
-for code, products in sorted(item_code_to_products.items()):
-    if len(products) > 1:
-        print(f"\nItem Code: {code}")
-        for p in products:
-            print(f"  {p['category']} (ID: {p['id']}) → {p['url']}")
-
-print("\n" + "=" * 80)
-print(f"URL mapping saved to url-mapping.json")
-print("=" * 80)
- 
+if __name__ == "__main__":
+    main()

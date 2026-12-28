@@ -1,152 +1,120 @@
-#!/usr/bin/env python3
-"""
-Validate no duplicate canonical URLs, schema URLs, and sitemap URLs.
-"""
-
-import re
+"""Run after generate-product-pages.py. Checks the static site without a server."""
+import argparse
 import json
+import re
+from html.parser import HTMLParser
 from pathlib import Path
-from collections import defaultdict
+from urllib.parse import unquote, urlsplit
+import xml.etree.ElementTree as ET
 
-# Load URL mapping
-with open(r'c:\Users\Risha\ogsnew\url-mapping.json', 'r', encoding='utf-8') as f:
-    url_mapping = json.load(f)
+from build_search_index import build_registry_entries, CATEGORY_FILES
 
-print("=" * 80)
-print("URL VALIDATION")
-print("=" * 80)
 
-# Check for duplicate static URLs
-static_urls = [url_info['url'] for url_info in url_mapping.values()]
-url_counts = defaultdict(int)
-for url in static_urls:
-    url_counts[url] += 1
+SITE = "https://www.oswalgiftnstationery.co.in/"
 
-duplicates = {url: count for url, count in url_counts.items() if count > 1}
 
-print(f"\nTotal static URLs: {len(static_urls)}")
-print(f"Unique static URLs: {len(url_counts)}")
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.links = set()
+        self.ids = set()
+        self.meta = {}
+        self.counts = {}
+        self.canonicals = []
+        self.source = Path(path or "index.html").read_text(encoding="utf-8")
+        self.feed(self.source)
 
-if duplicates:
-    print(f"\n❌ DUPLICATE STATIC URLs found:")
-    for url, count in duplicates.items():
-        print(f"  {url} (appears {count} times)")
-else:
-    print(f"\n✓ No duplicate static URLs")
+    def handle_starttag(self, tag, attributes):
+        attrs = dict(attributes)
+        self.counts[tag] = self.counts.get(tag, 0) + 1
+        if "id" in attrs:
+            self.ids.add(attrs["id"])
+        if tag == "meta":
+            self.meta[attrs.get("name") or attrs.get("property")] = attrs.get("content")
+        if attrs.get("rel") == "canonical":
+            self.canonicals.append(attrs["href"])
+        for key in ("src", "href", "srcset"):
+            if key in attrs:
+                self.links.add(attrs[key])
 
-# Check canonical URLs in product pages
-canonical_urls = []
-product_files = list(Path(r'c:\Users\Risha\ogsnew').glob('product-*.html'))
 
-print(f"\nChecking {len(product_files)} product page canonical URLs...")
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--manifest", help="Optional JSON list of remote paths for a sparse checkout")
+    args = parser.parse_args()
+    remote = set(json.loads(Path(args.manifest).read_text())) if args.manifest else set()
+    paths = ET.parse("sitemap.xml").getroot()
+    pages, titles, descriptions = {}, set(), set()
+    for node in paths:
+        url = node.findtext("{*}loc")
+        assert url.startswith(SITE), url
+        path = unquote(url[len(SITE):])
+        assert path not in pages and path not in ("index.html", "cart.html", "product.html"), path
+        page = pages[path] = Page(path)
+        assert page.canonicals == [url] and page.meta["og:url"] == url, url
+        assert "noindex" not in page.meta.get("robots", ""), url
+        assert page.counts["title"] == page.counts["h1"] == 1, url
+        title = re.search(r"<title>(.+)</title>", page.source)[1]
+        assert title.strip() and title not in titles, title
+        titles.add(title)
+        desc = page.meta["description"]
+        assert desc.strip() and desc not in descriptions, desc
+        descriptions.add(desc)
+        data = re.findall(r'<script type="application/ld\+json">(.*?)</script>', page.source, re.S)
+        assert len(data) == 1, url
+        page.graph = json.loads(data[0])["@graph"]
+        assert page.graph[0]["url"] == url, url
+        page.links.update((page.meta["og:image"], page.meta["twitter:image"]))
+        for img in node.findall("{*}image"):
+            page.links.add(img.findtext("{*}loc"))
 
-for product_file in product_files:
-    with open(product_file, 'r', encoding='utf-8') as f:
-        content = f.read()
-    
-    # Extract canonical URL
-    canonical_match = re.search(r'<link rel="canonical" href="([^"]*)"', content)
-    if canonical_match:
-        canonical_urls.append(canonical_match.group(1))
+    reached, pending = set(), [""]
+    while pending:
+        path = pending.pop()
+        if path in reached:
+            continue
+        reached.add(path)
+        for link in pages[path].links:
+            assert link, path
+            target = urlsplit(link)
+            if target.scheme and not link.startswith(SITE):
+                continue
+            dest = unquote(target.path.lstrip("/")) if target.path else path
+            if dest in pages:
+                pending.append(dest)
+                if target.fragment:
+                    assert target.fragment in pages[dest].ids, (path, link)
+            else:
+                assert dest == "cart.html" or not dest.endswith(".html"), (path, link)
+                assert Path(dest).is_file() or dest in remote, (path, link)
+    assert reached == pages.keys(), pages.keys() - reached
+    for path in ("cart.html", "product.html"):
+        assert "noindex" in Page(path).meta["robots"], path
+    robots = Path("robots.txt").read_text()
+    assert SITE + "sitemap.xml" in robots and "Disallow: /js" not in robots
 
-canonical_counts = defaultdict(int)
-for url in canonical_urls:
-    canonical_counts[url] += 1
+    entries = build_registry_entries()
+    rules = json.loads(Path("vercel.json").read_text())["redirects"]
+    for rule in rules:
+        assert rule["destination"][1:] in pages, rule
+        assert rule["source"][1:] not in pages, rule
+    for entry in entries:
+        dest = entry["staticUrl"]
+        category = entry["page"]
+        product = pages[dest]
+        assert dest in pages[category].links and category in product.links, dest
+        assert product.graph[0]["@type"] == "Product", dest
+        assert product.counts["table"] == 1 and "product-detail-actions" in product.source, dest
+        assert "product-detail-options" in product.source and "js/product-page.js" in product.links, dest
+        params = {"page": category, "id": str(entry["product"]["id"])}
+        matches = [r["destination"] for r in rules if r["source"] == "/product.html"
+                   and all(re.fullmatch(c["value"], params[c["key"]]) for c in r["has"])]
+        assert matches == ["/" + dest], (dest, matches)
+    for category, _ in CATEGORY_FILES.values():
+        items = pages[category].graph[0]["mainEntity"]["itemListElement"]
+        assert {p["url"] for p in items} == {SITE + e["staticUrl"] for e in entries if e["page"] == category}
+    print(f"Verified {len(pages)} linked pages, {len(entries)} products, {len(CATEGORY_FILES)} categories and {len(rules)} redirects.")
 
-canonical_duplicates = {url: count for url, count in canonical_counts.items() if count > 1}
 
-print(f"Total canonical URLs: {len(canonical_urls)}")
-print(f"Unique canonical URLs: {len(canonical_counts)}")
-
-if canonical_duplicates:
-    print(f"\n❌ DUPLICATE canonical URLs found:")
-    for url, count in canonical_duplicates.items():
-        print(f"  {url} (appears {count} times)")
-else:
-    print(f"\n✓ No duplicate canonical URLs")
-
-# Check schema URLs in product pages
-schema_urls = []
-
-for product_file in product_files:
-    with open(product_file, 'r', encoding='utf-8') as f:
-        content = f.read()
-    
-    # Extract Product schema URL (within @type: "Product")
-    # Find the Product schema block first
-    product_schema_match = re.search(r'<script id="dynamic-product-schema"[^>]*>(.*?)</script>', content, re.DOTALL)
-    if product_schema_match:
-        schema_block = product_schema_match.group(1)
-        # Extract the url field from the Product schema
-        url_match = re.search(r'"url":\s*"([^"]*)"', schema_block)
-        if url_match:
-            schema_urls.append(url_match.group(1))
-
-schema_counts = defaultdict(int)
-for url in schema_urls:
-    schema_counts[url] += 1
-
-schema_duplicates = {url: count for url, count in schema_counts.items() if count > 1}
-
-print(f"Total schema URLs: {len(schema_urls)}")
-print(f"Unique schema URLs: {len(schema_counts)}")
-
-if schema_duplicates:
-    print(f"\n❌ DUPLICATE schema URLs found:")
-    for url, count in schema_duplicates.items():
-        print(f"  {url} (appears {count} times)")
-else:
-    print(f"\n✓ No duplicate schema URLs")
-
-# Check sitemap URLs
-sitemap_path = Path(r'c:\Users\Risha\ogsnew') / 'sitemap.xml'
-with open(sitemap_path, 'r', encoding='utf-8') as f:
-    sitemap_content = f.read()
-
-sitemap_urls = re.findall(r'<loc>([^<]+)</loc>', sitemap_content)
-sitemap_counts = defaultdict(int)
-for url in sitemap_urls:
-    sitemap_counts[url] += 1
-
-sitemap_duplicates = {url: count for url, count in sitemap_counts.items() if count > 1}
-
-print(f"Total sitemap URLs: {len(sitemap_urls)}")
-print(f"Unique sitemap URLs: {len(sitemap_counts)}")
-
-if sitemap_duplicates:
-    print(f"\n❌ DUPLICATE sitemap URLs found:")
-    for url, count in sitemap_duplicates.items():
-        print(f"  {url} (appears {count} times)")
-else:
-    print(f"\n✓ No duplicate sitemap URLs")
-
-# Check that all URLs match
-print("\n" + "=" * 80)
-print("URL CONSISTENCY CHECK")
-print("=" * 80)
-
-# Check that static URLs match canonical URLs
-mismatch_count = 0
-for product_file in product_files:
-    filename = product_file.name
-    with open(product_file, 'r', encoding='utf-8') as f:
-        content = f.read()
-    
-    canonical_match = re.search(r'<link rel="canonical" href="([^"]*)"', content)
-    if canonical_match:
-        canonical_url = canonical_match.group(1)
-        expected_url = f"https://oswalgiftnstationery.co.in/{filename}"
-        if canonical_url != expected_url:
-            print(f"❌ Mismatch: {filename}")
-            print(f"   Expected: {expected_url}")
-            print(f"   Found: {canonical_url}")
-            mismatch_count += 1
-
-if mismatch_count == 0:
-    print(f"✓ All {len(product_files)} canonical URLs match filenames")
-else:
-    print(f"❌ {mismatch_count} canonical URL mismatches found")
-
-print("\n" + "=" * 80)
-print("VALIDATION COMPLETE")
-print("=" * 80)
+if __name__ == "__main__":
+    main()

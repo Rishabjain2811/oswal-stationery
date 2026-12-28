@@ -1,12 +1,4 @@
 (function (global) {
-  function escapeHtml(value) {
-    return String(value)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
-  }
-
   function getParams() {
     var params = new URLSearchParams(global.location.search);
     return {
@@ -60,7 +52,7 @@
       '<section class="product-detail-empty">' +
       '<h1>Product not found</h1>' +
       '<p>We could not find that product. Try searching from the navigation bar.</p>' +
-      '<a href="index.html#products" class="cta-btn">Browse categories</a>' +
+      '<a href="/#products" class="cta-btn">Browse categories</a>' +
       '</section>';
   }
 
@@ -95,180 +87,20 @@
     });
   }
 
-  function injectProductSchema(product, category, canonicalUrl) {
-    var schema = {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": product.name || 'Product',
-      "description": product.desc || product.description || '',
-      "category": category,
-      "url": canonicalUrl,
-      "manufacturer": {
-        "@type": "Organization",
-        "name": "OSWAL Gift N Stationery",
-        "url": "https://oswalgiftnstationery.co.in"
-      },
-      "brand": {
-        "@type": "Brand",
-        "name": "COLORS"
-      }
-    };
-    
-    if (product.image) {
-      schema.image = 'https://oswalgiftnstationery.co.in/' + product.image;
-    }
-    
-    if (product.specs && product.specs.itemCode && product.specs.itemCode.length > 0) {
-      schema.sku = product.specs.itemCode[0];
-    }
-    
-    var additionalProperties = [];
-    if (product.specs) {
-      if (product.specs.size && product.specs.size.length > 0) {
-        additionalProperties.push({
-          "@type": "PropertyValue",
-          "name": "Size",
-          "value": product.specs.size.join(', ')
-        });
-      }
-      if (product.specs.thickness && product.specs.thickness.length > 0) {
-        additionalProperties.push({
-          "@type": "PropertyValue",
-          "name": "Thickness",
-          "value": product.specs.thickness.join(', ')
-        });
-      }
-      if (product.specs.colours && product.specs.colours.length > 0) {
-        additionalProperties.push({
-          "@type": "PropertyValue",
-          "name": "Color",
-          "value": product.specs.colours.join(', ')
-        });
-      }
-      if (product.specs.packing && product.specs.packing.length > 0) {
-        additionalProperties.push({
-          "@type": "PropertyValue",
-          "name": "Packing",
-          "value": product.specs.packing.join(', ')
-        });
-      }
-    }
-    
-    if (additionalProperties.length > 0) {
-      schema.additionalProperty = additionalProperties;
-    }
-    
-    var schemaScript = document.getElementById('dynamic-product-schema');
-    if (schemaScript) {
-      schemaScript.textContent = JSON.stringify(schema);
-    }
-  }
-
   function renderProduct(entry, selectedCode) {
     var root = document.getElementById('product-detail-root');
     var product = entry.product;
     var category = entry.category;
-    var page = entry.page;
     var variants = global.OswalProductVariants;
     var id = product.id;
 
-    var productName = product.name || 'Product';
-    var productTitle = productName + ' | COLORS ' + category + ' | OSWAL GIFT N STATIONERY';
-    document.title = productTitle;
-
-    var productDesc = product.desc || 'Premium ' + productName + ' from COLORS by OSWAL GIFT N STATIONERY. High-quality office stationery for professional use.';
-    var metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.setAttribute('content', productDesc + ' View specifications, colors, sizes, and ordering options.');
-    }
-
-    var ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) {
-      ogTitle.setAttribute('content', productTitle);
-    }
-
-    var ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogDesc) {
-      ogDesc.setAttribute('content', productDesc);
-    }
-
-    var twitterTitle = document.querySelector('meta[name="twitter:title"]');
-    if (twitterTitle) {
-      twitterTitle.setAttribute('content', productTitle);
-    }
-
-    var twitterDesc = document.querySelector('meta[name="twitter:description"]');
-    if (twitterDesc) {
-      twitterDesc.setAttribute('content', productDesc);
-    }
-
-    var canonicalUrl = 'https://oswalgiftnstationery.co.in/' + page + '?id=' + id;
-    var canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) {
-      canonical.setAttribute('href', canonicalUrl);
-    }
-
-    var ogUrl = document.querySelector('meta[property="og:url"]');
-    if (ogUrl) {
-      ogUrl.setAttribute('content', canonicalUrl);
-    }
-
-    injectProductSchema(product, category, canonicalUrl);
-
-    var primaryImage = product.image || '';
-    var ogImage = document.querySelector('meta[property="og:image"]');
-    if (ogImage && primaryImage) {
-      ogImage.setAttribute('content', 'https://oswalgiftnstationery.co.in/' + primaryImage);
-    }
-
-    var twitterImage = document.querySelector('meta[name="twitter:image"]');
-    if (twitterImage && primaryImage) {
-      twitterImage.setAttribute('content', 'https://oswalgiftnstationery.co.in/' + primaryImage);
-    }
-
-    var images = Array.isArray(product.images) && product.images.length
-      ? product.images
-      : (product.image ? [product.image] : []);
-    var primaryImageSrc = images[0] || '';
-    var thumbs = images.length > 1
-      ? images.map(function (src, index) {
-        return '<button type="button" class="product-detail-thumb' + (index === 0 ? ' active' : '') +
-          '" data-src="' + escapeHtml(src) + '"><img src="' + escapeHtml(src) + '" alt="" /></button>';
-      }).join('')
-      : '';
-
-    var desc = product.desc ? '<p class="product-detail-desc">' + escapeHtml(product.desc) + '</p>' : '';
-    var longDesc = product.description
-      ? '<div class="product-detail-long-desc">' + escapeHtml(product.description) + '</div>'
-      : '';
-
+    var productName = root.querySelector('h1').textContent;
     var codePicker = variants ? variants.renderCodePicker(product, 'detail-' + id, 'data-id="' + id + '"') : '';
     var colourPicker = variants ? variants.renderColourPicker(product, 'detail-' + id, 'data-id="' + id + '"') : '';
-    var specTable = variants ? variants.renderSpecTable(product) : '';
-
-    root.innerHTML =
-      '<section class="product-detail">' +
-      '<a href="' + escapeHtml(page) + '" class="product-detail-back">← Back to ' + escapeHtml(category) + '</a>' +
-      '<div class="product-detail-layout">' +
-      '<div class="product-detail-gallery">' +
-      '<div class="product-detail-image-stage" id="product-image-stage">' +
-      (primaryImageSrc
-        ? '<img src="' + escapeHtml(primaryImageSrc) + '" alt="' + escapeHtml(productName) +
-          '" class="product-detail-image" id="product-detail-image" />'
-        : '') +
-      '<span class="product-detail-zoom-hint">Click image to zoom</span>' +
-      '</div>' +
-      (thumbs ? '<div class="product-detail-thumbs">' + thumbs + '</div>' : '') +
-      '</div>' +
-      '<div class="product-detail-info">' +
-      '<p class="product-detail-category">COLORS ' + escapeHtml(category) + '</p>' +
-      '<h1 class="product-detail-title">' + escapeHtml(productName) + '</h1>' +
-      desc + longDesc +
-      specTable +
-      '<div class="product-detail-options">' + codePicker + colourPicker + '</div>' +
-      '<div class="product-detail-actions">' +
+    root.querySelector('.product-detail-options').innerHTML = codePicker + colourPicker;
+    root.querySelector('.product-detail-actions').innerHTML =
       '<div class="unit-segmented-control">' +
-      '<button class="segmented-tab" data-unit="carton" class="active">Cartons</button>' +
+      '<button class="segmented-tab active" data-unit="carton">Cartons</button>' +
       '<button class="segmented-tab" data-unit="pieces">Pieces</button>' +
       '</div>' +
       '<div class="quantity-group" id="carton-quantity-group">' +
@@ -283,11 +115,7 @@
       '<span class="quantity-unit">PCS</span>' +
       '<button class="quantity-btn" data-action="increase" data-unit="pieces">+</button>' +
       '</div>' +
-      '<button class="cta-btn add-to-cart-detail" data-id="' + id + '">Add to Cart</button>' +
-      '</div>' +
-      '</div>' +
-      '</div>' +
-      '</section>';
+      '<button class="cta-btn add-to-cart-detail" data-id="' + id + '">Add to Cart</button>';
 
     var codeSelect = root.querySelector('.item-code-select:not(.colour-select)');
     var colourSelect = root.querySelector('.colour-select');
@@ -378,13 +206,15 @@
       });
     }
     
-    if (selectedCode && codeSelect) {
-      Array.prototype.slice.call(codeSelect.options).forEach(function (option) {
-        if (global.OswalSearchIndex && global.OswalSearchIndex.normalizeQuery(option.value) ===
-            global.OswalSearchIndex.normalizeQuery(selectedCode)) {
-          codeSelect.value = option.value;
-        }
+    if (selectedCode && codeSelect && global.OswalSearchIndex) {
+      var options = Array.from(codeSelect.options);
+      var normalize = global.OswalSearchIndex.normalizeQuery;
+      var match = options.find(function (option) {
+        return option.value.toLowerCase() === selectedCode.toLowerCase();
+      }) || options.find(function (option) {
+        return normalize(option.value) === normalize(selectedCode);
       });
+      if (match) codeSelect.value = match.value;
     }
     if (codeSelect && colourSelect && variants) {
       variants.syncColourToCode(product, codeSelect, colourSelect);
@@ -475,7 +305,7 @@
     }
 
     var entry = null;
-    var code = '';
+    var code = getParams().code;
 
     // Try static URL first
     var staticUrl = getStaticUrlParams();
@@ -489,7 +319,7 @@
     }
 
     // Fall back to query parameters
-    if (!entry) {
+    if (!staticUrl) {
       var params = getParams();
       if (params.page && params.id) {
         entry = global.OswalProductRegistry.find(params.page, params.id);
@@ -499,6 +329,10 @@
 
     if (!entry) {
       renderNotFound(root); 
+      return;
+    }
+    if (!staticUrl) {
+      global.location.replace(entry.staticUrl + (code ? '?code=' + encodeURIComponent(code) : ''));
       return;
     }
     renderProduct(entry, code);
