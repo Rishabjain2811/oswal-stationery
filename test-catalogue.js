@@ -28,9 +28,15 @@ function testSelection(code) {
   const result = index.search(code)[0];
   assert.equal(result.matchedCode, code);
   const entry = registry.findByStaticUrl(result.staticUrl);
-  const picker = { options: entry.product.specs.itemCode.map(value => ({ value })) };
+  const picker = {
+    options: entry.product.specs.itemCode.map(value => ({ value })),
+    get selectedIndex() { return this.options.findIndex(o => o.value === this.value); },
+    addEventListener(name, fn) { this[name] = fn; }
+  };
+  const quote = { href: 'https://wa.me/919841137922?text=quote' };
   const listeners = {};
   const elements = {
+    '.buyer-notes a[href^="https://wa.me/"]': quote,
     'h1': { textContent: result.productName },
     '.product-detail-options': {},
     '.product-detail-actions': {},
@@ -52,13 +58,21 @@ function testSelection(code) {
     OswalProductRegistry: registry, OswalSearchIndex: index, OswalProductVariants: variants,
     OswalCategoryPage: { addItem(...args) { cart = args; } }
   };
-  vm.runInNewContext(detailScript, { document, window, URLSearchParams });
+  vm.runInNewContext(detailScript, { document, window, URL, URLSearchParams });
   assert.equal(picker.value, code);
   assert.ok(elements['.product-detail-actions'].innerHTML.includes('Add to Cart'));
   listeners.click();
   assert.equal(cart[0], entry.product);
   assert.equal(cart[3], code);
   assert.equal(cart[5], 'carton');
+  if (code === 'CL820F') {
+    const draft = () => new URL(quote.href).searchParams.get('text');
+    assert.match(draft(), /CL820F \(FC\)/);
+    assert.ok(!draft().includes('CL820A'));
+    picker.value = 'CL820A';
+    picker.change();
+    assert.match(draft(), /CL820A \(A4\)/);
+  }
   assert.equal(document.title, undefined, 'Leave the static title intact');
 }
 ['CL805F', 'CL820F', 'SP200', 'SP-200'].forEach(testSelection);

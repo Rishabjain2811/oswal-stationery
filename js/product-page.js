@@ -223,8 +223,25 @@
       });
     }
 
-    // Don't use wireQuantityInput for product detail page - we handle quantity differently
-    // with the segmented control and custom unit handling
+    // Keep multi-code enquiries in sync with searches and subsequent changes.
+    var quote = root.querySelector('.buyer-notes a[href^="https://wa.me/"]');
+    if (quote && codeSelect && codeSelect.options.length > 1) {
+      var baseQuote = quote.href;
+      function updateQuote() {
+        var selected = codeSelect.value;
+        if (!selected) {
+          quote.href = baseQuote;
+          return;
+        }
+        var size = (product.specs.size || [])[codeSelect.selectedIndex];
+        var item = product.name + ' ' + selected + (size ? ' (' + size + ')' : '');
+        var url = new URL(baseQuote);
+        url.searchParams.set('text', 'Please quote for ' + item + '. Quantity and delivery PIN code: ');
+        quote.href = url.href;
+      }
+      updateQuote();
+      codeSelect.addEventListener('change', updateQuote);
+    }
 
     root.querySelector('.add-to-cart-detail').addEventListener('click', function () {
       if (!global.OswalCategoryPage) return;
