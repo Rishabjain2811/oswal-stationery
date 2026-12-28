@@ -6478,9 +6478,8 @@ footer a:hover {
   #site-content .navbar.home-hero-nav.nav-over-hero {
     color: #fff;
     color: #fff;
-        background: #ffffff !important;
-    border-bottom: 1px solid #111;
-    backdrop-filter: none;
+    background: #ffffff00 !important;
+    border-bottom: 1px solid #11111100;
     -webkit-backdrop-filter: none;
   }
 
