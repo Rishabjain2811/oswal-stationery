@@ -40,7 +40,9 @@
   function buildResultUrl(entry) {
     if (global.OswalProductRegistry && global.OswalProductRegistry.buildStaticUrl) {
       var staticUrl = global.OswalProductRegistry.buildStaticUrl(entry.page, entry.productId);
-      if (staticUrl) return staticUrl;
+      if (staticUrl && !staticUrl.includes('?')) {
+        return staticUrl + (entry.matchedCode ? '?code=' + encodeURIComponent(entry.matchedCode) : '');
+      }
     }
     if (global.OswalProductRegistry && global.OswalProductRegistry.buildUrl) {
       return global.OswalProductRegistry.buildUrl(entry.page, entry.productId, entry.matchedCode);
@@ -66,10 +68,10 @@
     var cartCount = existingCartCount ? existingCartCount.textContent : '0';
     navbar.appendChild(navLinks);
     navLogo.innerHTML =
-      '<a class="standard-nav-brand" href="index.html">' +
+      '<a class="standard-nav-brand" href="/">' +
       '<img src="colors%20logo.jpg" alt="OSWAL Logo" class="logo-img default-nav-logo" width="120" height="40" loading="lazy">' +
       '<img src="colors%20logo.jpg" alt="COLORS Logo" class="logo-img mobile-nav-logo" width="120" height="40" loading="lazy">' +
-      '<span class="brand">OSWAL &nbsp; G I FT &nbsp;  \'N\' &nbsp; STATI O N E RY</span>' +
+      '<span class="brand">OSWAL GIFT N STATIONERY</span>' +
       '</a>';
 
     if (!navToggle) {
@@ -88,9 +90,11 @@
     navbar.insertBefore(navToggle, navLinks);
     navLinks.id = 'primary-navigation';
     navLinks.innerHTML =
-      '<li><a href="index.html#home">Home</a></li>' +
-      '<li class="dropdown"><a href="index.html#products" class="dropdown-toggle">Products</a>' +
+      '<li><a href="/">Home</a></li>' +
+      '<li class="dropdown"><a href="/#products" class="dropdown-toggle">Products</a>' +
       '<ul class="dropdown-menu">' +
+      '<li><a href="colors-stationery.html">COLORS stationery</a></li>' +
+      '<li><a href="wholesale-files-folders-india.html">Wholesale orders</a></li>' +
       '<li><a href="report-cover-files.html">Report Cover Files</a></li>' +
       '<li><a href="sheet-protectors.html">Sheet Protectors</a></li>' +
       '<li><a href="clip-files.html">Clip Files Series</a></li>' +
@@ -99,16 +103,16 @@
       '<li><a href="button-files.html">Button Bags Series</a></li>' +
       '<li><a href="zipper-bag-series.html">Zipper Bag Series</a></li>' +
       '<li><a href="document-bags.html">Documents Bag / Expanding Files Series</a></li>' +
-      '<li><a href="separators.html">Index/Seperators Series</a></li>' +
+      '<li><a href="separators.html">Index/Separators Series</a></li>' +
       '<li><a href="paper-board-files.html">Paper Board Files Series</a></li>' +
       '<li><a href="display-files.html">Display Solution Products Series</a></li>' +
       '<li><a href="leatherite-executive-bags.html">Leatherite Bags Series</a></li>' +
       '<li><a href="conference-folders.html">PP &amp; Leatherite Conference Files / Hotel Files</a></li>' +
       '<li><a href="stationery-products.html">Stationery Products</a></li>' +
       '</ul></li>' +
-      '<li><a href="index.html#about">About</a></li>' +
+      '<li><a href="/#about">About</a></li>' +
       '<li><a href="links.html">Links</a></li>' +
-      '<li class="dropdown"><a href="#" class="dropdown-toggle">Resources</a>' +
+      '<li class="dropdown"><a href="colors-stationery.html" class="dropdown-toggle">Resources</a>' +
       '<ul class="dropdown-menu">' +
       '<li><a href="complete-guide-to-office-filing-systems.html">Office Filing Systems Guide</a></li>' +
       '<li><a href="buying-guide-report-cover-files.html">Report Cover Files Guide</a></li>' +
@@ -394,7 +398,7 @@
     var card = null;
     if (productId) {
       var addBtn = document.querySelector('.product-card .add-to-cart[data-id="' + productId + '"]');
-      card = addBtn ? addBtn.closest('.product-card') : null;
+      card = addBtn ? addBtn.closest('.product-card') : document.getElementById('product-' + productId);
     }
 
     if (!card && code) {

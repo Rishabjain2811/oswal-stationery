@@ -7067,3 +7067,45 @@ footer a:hover {
   }
 }
 
+
+/* Catalogue introductions, product navigation and trade enquiries */
+.buyer-notes {
+  color: #222;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  margin: 1.4rem 0;
+  max-width: 76ch;
+}
+.buyer-notes p + p { margin-top: .75rem; }
+.buyer-notes a, .about-main a, .faq-answer a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.buying-page {
+  width: min(100% - 2.5rem, 64rem);
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4rem) 0;
+  font-size: clamp(1rem, 1.6vw, 1.18rem);
+}
+.buying-page h1, .buying-page h2 {
+  font-family: Outfit, Inter, sans-serif;
+  line-height: 1.12;
+  letter-spacing: -.035em;
+  margin-bottom: 1rem;
+}
+.buying-page h1 { font-size: clamp(2rem, 5vw, 4rem); }
+.buying-page h2 { margin-top: 2.25rem; }
+.buying-page ul, .buying-page ol { padding-left: 1.35em; margin-bottom: 2rem; }
+.buying-page li { margin-bottom: .65rem; break-inside: avoid; }
+.home-intro { text-align: center; }
+@media (min-width: 760px) { .buying-page ul { columns: 2; } }
+header.hero-section[id$="-hero"]:not(#home):not(#links-hero) .hero-title {
+  font-size: clamp(2rem, 6vw, 5rem);
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+.product-detail-title, .product-title-link { overflow-wrap: anywhere; }
+.product-detail-layout > * { min-width: 0; }
+.product-spec-table-wrap { overflow-x: auto; }
+#site-content.reveal { transform: none; }

@@ -90,8 +90,8 @@
   },
   {
     "productId": 32,
-    "productName": "Buisness Cards Albumn",
-    "searchName": "buisness cards albumn",
+    "productName": "Business Cards Album",
+    "searchName": "business cards album",
     "category": "Visiting Card Holders Series",
     "page": "card-holders.html",
     "codes": [
@@ -101,8 +101,8 @@
   },
   {
     "productId": 31,
-    "productName": "Buisness Cards Holder",
-    "searchName": "buisness cards holder",
+    "productName": "Business Cards Holder",
+    "searchName": "business cards holder",
     "category": "Visiting Card Holders Series",
     "page": "card-holders.html",
     "codes": [
@@ -424,8 +424,8 @@
   },
   {
     "productId": 50,
-    "productName": "Double Side PP Coated Level Arch Clip File",
-    "searchName": "double side pp coated level arch clip file",
+    "productName": "Double Side PP Coated Lever Arch Clip File",
+    "searchName": "double side pp coated lever arch clip file",
     "category": "Paper Board Files Series",
     "page": "paper-board-files.html",
     "codes": [
@@ -435,8 +435,8 @@
   },
   {
     "productId": 51,
-    "productName": "Double Side PP Coated Level Arch Clip File",
-    "searchName": "double side pp coated level arch clip file",
+    "productName": "Double Side PP Coated Lever Arch Clip File",
+    "searchName": "double side pp coated lever arch clip file",
     "category": "Paper Board Files Series",
     "page": "paper-board-files.html",
     "codes": [
@@ -446,8 +446,8 @@
   },
   {
     "productId": 511,
-    "productName": "Double Side PP Coated Level Arch Clip File",
-    "searchName": "double side pp coated level arch clip file",
+    "productName": "Double Side PP Coated Lever Arch Clip File",
+    "searchName": "double side pp coated lever arch clip file",
     "category": "Paper Board Files Series",
     "page": "paper-board-files.html",
     "codes": [
@@ -714,7 +714,7 @@
     "codes": [
       "Mesh  Zipper  Bag"
     ],
-    "staticUrl": "product-.html"
+    "staticUrl": "product-mesh-zipper-bags.html"
   },
   {
     "productId": 62,
@@ -766,8 +766,8 @@
   },
   {
     "productId": 66,
-    "productName": "PP Colors Seperators With Index Tabs",
-    "searchName": "pp colors seperators with index tabs",
+    "productName": "PP Colors Separators With Index Tabs",
+    "searchName": "pp colors separators with index tabs",
     "category": "Index / Separators",
     "page": "separators.html",
     "codes": [
@@ -1344,7 +1344,7 @@
     "codes": [
       "Satin  Zipper  Bag"
     ],
-    "staticUrl": "product-zipper-bag-series-.html"
+    "staticUrl": "product-satin-zipper-bags.html"
   },
   {
     "productId": 8,
@@ -1580,10 +1580,6 @@
     return String(query || '').replace(/[^A-Za-z0-9]/g, '').toUpperCase();
   }
 
-  function normalizeKey(code) {
-    return String(code || '').replace(/[^A-Z0-9]/g, '').toUpperCase();
-  }
-
   function normalizeName(query) {
     return String(query || '')
       .toLowerCase()
@@ -1596,85 +1592,36 @@
     return String(name || '').replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
   }
 
-  function search(query) {
-    var normalizedQuery = normalizeQuery(query);
-    if (!normalizedQuery) return [];
-
+  function search(query, limit) {
+    var raw = String(query || '').toLowerCase().replace(/\b(colou?rs|brand|series)\b/g, ' ').trim();
+    var words = normalizeName(raw);
+    if (!words) return [];
+    var key = normalizeQuery(words);
+    var terms = words.split(/\s+/).map(function (word) {
+      return word.length > 3 ? word.replace(/s$/, '') : word;
+    });
     var results = [];
-    var normalizedQueryLower = normalizedQuery.toLowerCase();
-    
-    // Also create a version with spaces for better matching
-    var queryWithSpaces = normalizeName(query);
-    var queryWords = queryWithSpaces.split(' ').filter(function(word) { return word.length > 0; });
-    
-    for (var i = 0; i < products.length; i++) {
-      var product = products[i];
-      var searchName = product.searchName;
-      var productName = product.productName;
-      var category = product.category;
-      var codes = product.codes || [];
-
-      // Normalize the search name for comparison
-      var normalizedSearchName = normalizeName(searchName);
-      var normalizedProductName = normalizeName(productName);
-      var normalizedCategory = normalizeName(category);
-      
-      // Check for exact match in normalized names (preserves spaces)
-      var nameMatch = normalizedSearchName.indexOf(normalizedQueryLower) !== -1 || 
-                     normalizedProductName.indexOf(normalizedQueryLower) !== -1;
-      
-      // Check for category match
-      var categoryMatch = normalizedCategory.indexOf(normalizedQueryLower) !== -1;
-      
-      // Check for word-by-word matching (handles "wall hanger" matching "wall hanger")
-      if (!nameMatch && !categoryMatch && queryWords.length > 0) {
-        var wordMatchCount = 0;
-        for (var k = 0; k < queryWords.length; k++) {
-          var word = queryWords[k];
-          // Check if this word appears in either search name, product name, or category
-          if (normalizedSearchName.indexOf(word) !== -1 || 
-              normalizedProductName.indexOf(word) !== -1 ||
-              normalizedCategory.indexOf(word) !== -1) {
-            wordMatchCount++;
-          }
-        }
-        // If all words match or at least 2 words match (for longer queries), consider it a match
-        if (wordMatchCount === queryWords.length || wordMatchCount >= 2) {
-          nameMatch = true;
-        }
+    products.forEach(function (product) {
+      var codes = product.codes;
+      var exact = codes.find(function (code) { return code.toLowerCase() === raw; });
+      var matched = exact || codes.find(function (code) { return normalizeQuery(code) === key; })
+        || codes.find(function (code) { return normalizeQuery(code).includes(key); });
+      var name = normalizeName(product.searchName + ' ' + product.category);
+      var text = name + ' ' + normalizeName(codes.join(' '));
+      if (!matched && !normalizeQuery(name).includes(key) &&
+          !terms.every(function (term) { return text.includes(term); })) return;
+      if (!matched) {
+        matched = codes.find(function (code) {
+          return terms.includes(normalizeQuery(code).toLowerCase());
+        });
       }
-      
-      // Check for partial matches (handles "hang" matching "hanger")
-      if (!nameMatch && !categoryMatch && normalizedQueryLower.length >= 3) {
-        if (normalizedSearchName.indexOf(normalizedQueryLower.substring(0, 3)) !== -1 ||
-            normalizedProductName.indexOf(normalizedQueryLower.substring(0, 3)) !== -1 ||
-            normalizedCategory.indexOf(normalizedQueryLower.substring(0, 3)) !== -1) {
-          nameMatch = true;
-        }
-      }
-      
-      var codeMatch = false;
-      for (var j = 0; j < codes.length; j++) {
-        if (normalizeKey(codes[j]).indexOf(normalizedQuery) !== -1) {
-          codeMatch = true;
-          break;
-        }
-      }
-
-      if (nameMatch || categoryMatch || codeMatch) {
-        var matchedCode = codeMatch ? codes[0] : null;
-        results.push({
-          productId: product.productId,
-          productName: product.productName,
-          category: product.category,
-          page: product.page,
-          matchedCode: matchedCode,
-          staticUrl: product.staticUrl
-        });  
-      }
-    }
-
-    return results;
+      results.push(Object.assign({}, product, {
+        matchedCode: matched || null,
+        rank: exact ? 0 : matched ? 1 : product.searchName.includes(words) ? 2 : 3
+      }));
+    });
+    results.sort(function (a, b) { return a.rank - b.rank; });
+    return limit ? results.slice(0, limit) : results;
   }
 
   global.OswalSearchIndex = {

@@ -5,7 +5,9 @@
   "description": "OSWAL GIFT N STATIONERY - Static site with API",
   "scripts": {
     "dev": "cd server && node index.js",
-    "start": "cd server && node index.js"
+    "start": "cd server && node index.js",
+    "seo": "python3 generate-url-mapping.py && python3 generate-product-pages.py",
+    "test:seo": "python3 validate-urls.py && node test-catalogue.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
@@ -17,4 +19,3 @@
     "mysql2": "^3.6.5"
   }
 }
- 

@@ -3,5071 +3,2383 @@
     {
       "source": "/api/:path*",
       "destination": "/api/:path*"
-    },
-    {
-      "source": "/product.html",
-      "destination": "/index.html"
     }
   ],
   "redirects": [
     {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "stationery-products.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "71"
-        }
-      ],
-      "destination": "/product-CL8022.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "stationery-products.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "71"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL8022.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "stationery-products.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "72"
-        }
-      ],
-      "destination": "/product-CL8033.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "stationery-products.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "72"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL8033.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "stationery-products.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "70"
-        }
-      ],
-      "destination": "/product-CLE804.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "stationery-products.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "70"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CLE804.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "17"
-        }
-      ],
-      "destination": "/product-CL10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "17"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "16"
-        }
-      ],
-      "destination": "/product-CL772.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "16"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL772.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "20"
-        }
-      ],
-      "destination": "/product-ICON-771.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "20"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-ICON-771.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "19"
-        }
-      ],
-      "destination": "/product-CF10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "19"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CF10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "card-holders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "32"
-        }
-      ],
-      "destination": "/product-ICON-600IC.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "card-holders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "32"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-ICON-600IC.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "card-holders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "31"
-        }
-      ],
-      "destination": "/product-CL120K.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "card-holders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "31"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL120K.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "55"
-        }
-      ],
-      "destination": "/product-CL4406.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "55"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL4406.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "56"
-        }
-      ],
-      "destination": "/product-CL4409.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "56"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL4409.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "63"
-        }
-      ],
-      "destination": "/product-CL9001A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "63"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL9001A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "64"
-        }
-      ],
-      "destination": "/product-CL102A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "64"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL102A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "65"
-        }
-      ],
-      "destination": "/product-CP24.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "65"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP24.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "66"
-        }
-      ],
-      "destination": "/product-CP25.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "66"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP25.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "67"
-        }
-      ],
-      "destination": "/product-CP31.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "67"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP31.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "68"
-        }
-      ],
-      "destination": "/product-CP37.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "68"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP37.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "69"
-        }
-      ],
-      "destination": "/product-CP45.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "69"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP45.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "70"
-        }
-      ],
-      "destination": "/product-CP50.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "70"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP50.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "71"
-        }
-      ],
-      "destination": "/product-CP66.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "71"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP66.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "72"
-        }
-      ],
-      "destination": "/product-CP10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "72"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "73"
-        }
-      ],
-      "destination": "/product-CP96.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "73"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP96.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "74"
-        }
-      ],
-      "destination": "/product-CP100.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "74"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP100.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "54"
-        }
-      ],
-      "destination": "/product-CL501.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "54"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL501.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "leatherite-executive-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "60"
-        }
-      ],
-      "destination": "/product-CP401-10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "leatherite-executive-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "60"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP401-10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "leatherite-executive-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "61"
-        }
-      ],
-      "destination": "/product-CP400-10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "leatherite-executive-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "61"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP400-10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "66"
-        }
-      ],
-      "destination": "/product-10-Folder-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "66"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-10-Folder-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "57"
-        }
-      ],
-      "destination": "/product-CL812F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "57"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL812F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "58"
-        }
-      ],
-      "destination": "/product-STYLO-DC-A4.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "58"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-STYLO-DC-A4.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "14"
-        }
-      ],
-      "destination": "/product-CL10A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "14"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL10A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "15"
-        }
-      ],
-      "destination": "/product-CL10F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "15"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL10F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "stationery-products.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "73"
-        }
-      ],
-      "destination": "/product-CL318A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "stationery-products.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "73"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL318A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "75"
-        }
-      ],
-      "destination": "/product-CL211F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "75"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL211F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "76"
-        }
-      ],
-      "destination": "/product-CL212F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "76"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL212F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "77"
-        }
-      ],
-      "destination": "/product-CL236F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "77"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL236F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "50"
-        }
-      ],
-      "destination": "/product-CL556F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "50"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL556F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "51"
-        }
-      ],
-      "destination": "/product-paper-board-files-CL556F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "51"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-paper-board-files-CL556F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "511"
-        }
-      ],
-      "destination": "/product-paper-board-files-CL1556F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "511"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-paper-board-files-CL1556F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "12"
-        }
-      ],
-      "destination": "/product-CL451A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "12"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL451A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "leatherite-executive-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "62"
-        }
-      ],
-      "destination": "/product-CP131.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "leatherite-executive-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "62"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CP131.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "44"
-        }
-      ],
-      "destination": "/product-CL813F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "44"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL813F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "45"
-        }
-      ],
-      "destination": "/product-CL1212F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "45"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL1212F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "46"
-        }
-      ],
-      "destination": "/product-CL8821F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "46"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL8821F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "47"
-        }
-      ],
-      "destination": "/product-CL8065F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "47"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL8065F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "48"
-        }
-      ],
-      "destination": "/product-CL6016F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "48"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL6016F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "49"
-        }
-      ],
-      "destination": "/product-CL6018F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "49"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL6018F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "50"
-        }
-      ],
-      "destination": "/product-CL6026F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "50"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL6026F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "51"
-        }
-      ],
-      "destination": "/product-CL6028F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "51"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL6028F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "52"
-        }
-      ],
-      "destination": "/product-CL8057A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "52"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL8057A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "53"
-        }
-      ],
-      "destination": "/product-CL8071A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "53"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL8071A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "54"
-        }
-      ],
-      "destination": "/product-CL816A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "document-bags.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "54"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL816A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "43"
-        }
-      ],
-      "destination": "/product-CL114F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "43"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL114F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "44"
-        }
-      ],
-      "destination": "/product-CL119F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "44"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL119F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "4"
-        }
-      ],
-      "destination": "/product-CL320A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "4"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL320A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "18"
-        }
-      ],
-      "destination": "/product-clear-books-CF10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clear-books.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "18"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-clear-books-CF10.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "59"
-        }
-      ],
-      "destination": "/product-INFO-FOLDER-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "59"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-INFO-FOLDER-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "65"
-        }
-      ],
-      "destination": "/product-display-files-10-Folder-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "65"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-display-files-10-Folder-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "2"
-        }
-      ],
-      "destination": "/product-CL310.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "2"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL310.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "57"
-        }
-      ],
-      "destination": "/product-CL504.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "57"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL504.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "58"
-        }
-      ],
-      "destination": "/product-CL508.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "58"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL508.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "62"
-        }
-      ],
-      "destination": "/product-5-Folder.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "62"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-5-Folder.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "53"
-        }
-      ],
-      "destination": "/product-CL308A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "53"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL308A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "52"
-        }
-      ],
-      "destination": "/product-CL309A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "paper-board-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "52"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL309A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "64"
-        }
-      ],
-      "destination": "/product-1-Folder-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "64"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-1-Folder-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "separators.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "66"
-        }
-      ],
-      "destination": "/product-CL010.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "separators.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "66"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL010.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "separators.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "67"
-        }
-      ],
-      "destination": "/product-N5.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "separators.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "67"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-N5.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "separators.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "68"
-        }
-      ],
-      "destination": "/product-NZ.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "separators.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "68"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-NZ.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "zipper-bag-series.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "40"
-        }
-      ],
-      "destination": "/product-CLP53.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "zipper-bag-series.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "40"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CLP53.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "53"
-        }
-      ],
-      "destination": "/product-CL201T.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "53"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL201T.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "54"
-        }
-      ],
-      "destination": "/product-CL202T.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "54"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL202T.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "55"
-        }
-      ],
-      "destination": "/product-CL203B.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "55"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL203B.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "56"
-        }
-      ],
-      "destination": "/product-CL204B.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "56"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL204B.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "zipper-bag-series.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "41"
-        }
-      ],
-      "destination": "/product-CLF53.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "zipper-bag-series.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "41"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CLF53.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "78"
-        }
-      ],
-      "destination": "/product-CL402F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "78"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL402F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "79"
-        }
-      ],
-      "destination": "/product-CL408F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "79"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL408F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "80"
-        }
-      ],
-      "destination": "/product-CL410F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "80"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL410F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "62"
-        }
-      ],
-      "destination": "/product-CL261A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "conference-folders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "62"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL261A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "45"
-        }
-      ],
-      "destination": "/product-CL801.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "45"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL801.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "46"
-        }
-      ],
-      "destination": "/product-CL802.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "46"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL802.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "47"
-        }
-      ],
-      "destination": "/product-CL804F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "47"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL804F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "48"
-        }
-      ],
-      "destination": "/product-CL805F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "48"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL805F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "49"
-        }
-      ],
-      "destination": "/product-CL1000F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "49"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL1000F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "50"
-        }
-      ],
-      "destination": "/product-CL1027F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "50"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL1027F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "51"
-        }
-      ],
-      "destination": "/product-CL1032F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "51"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL1032F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "52"
-        }
-      ],
-      "destination": "/product-CL1034F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "52"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL1034F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "53"
-        }
-      ],
-      "destination": "/product-CL1041F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "53"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL1041F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "54"
-        }
-      ],
-      "destination": "/product-CL1042F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "54"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL1042F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "55"
-        }
-      ],
-      "destination": "/product-CL1043F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "55"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL1043F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "56"
-        }
-      ],
-      "destination": "/product-CL1044F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "56"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL1044F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "57"
-        }
-      ],
-      "destination": "/product-CL2000F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "57"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL2000F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "58"
-        }
-      ],
-      "destination": "/product-CL2001F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "58"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL2001F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "59"
-        }
-      ],
-      "destination": "/product-CL2002F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "59"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL2002F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "60"
-        }
-      ],
-      "destination": "/product-CL2003F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "60"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL2003F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "61"
-        }
-      ],
-      "destination": "/product-CL2004F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "61"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL2004F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "62"
-        }
-      ],
-      "destination": "/product-CL2005F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "62"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL2005F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "63"
-        }
-      ],
-      "destination": "/product-CL2029F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "63"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL2029F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "64"
-        }
-      ],
-      "destination": "/product-CL2030F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "64"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL2030F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "65"
-        }
-      ],
-      "destination": "/product-CL2401F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "65"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL2401F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "66"
-        }
-      ],
-      "destination": "/product-CL2402F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "66"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL2402F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "67"
-        }
-      ],
-      "destination": "/product-CL3000F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "67"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL3000F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "68"
-        }
-      ],
-      "destination": "/product-CL3020F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "68"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL3020F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "69"
-        }
-      ],
-      "destination": "/product-CL3021F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "69"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL3021F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "70"
-        }
-      ],
-      "destination": "/product-CL3022F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "70"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL3022F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "71"
-        }
-      ],
-      "destination": "/product-CL3026F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "71"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL3026F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "72"
-        }
-      ],
-      "destination": "/product-CL4000F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "72"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL4000F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "73"
-        }
-      ],
-      "destination": "/product-CL5000F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "73"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL5000F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "74"
-        }
-      ],
-      "destination": "/product-CL209F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "74"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL209F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "10"
-        }
-      ],
-      "destination": "/product-CL421A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "10"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL421A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "3"
-        }
-      ],
-      "destination": "/product-CL-RF102.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "3"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL-RF102.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "7"
-        }
-      ],
-      "destination": "/product-CL220.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "7"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL220.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "13"
-        }
-      ],
-      "destination": "/product-CL820A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "13"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL820A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "14"
-        }
-      ],
-      "destination": "/product-CL720A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "14"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL720A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "15"
-        }
-      ],
-      "destination": "/product-CL521A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "15"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL521A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "16"
-        }
-      ],
-      "destination": "/product-CL516A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "16"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL516A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "sheet-protectors.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "8"
-        }
-      ],
-      "destination": "/product-SP50.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "sheet-protectors.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "8"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-SP50.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "stationery-products.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "69"
-        }
-      ],
-      "destination": "/product-CL9882.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "stationery-products.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "69"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL9882.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "6"
-        }
-      ],
-      "destination": "/product-CL341A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "6"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL341A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "11"
-        }
-      ],
-      "destination": "/product-CL431A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "clip-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "11"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL431A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "35"
-        }
-      ],
-      "destination": "/product-CL303.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "35"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL303.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "36"
-        }
-      ],
-      "destination": "/product-CL503A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "36"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL503A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "37"
-        }
-      ],
-      "destination": "/product-CL603F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "37"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL603F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "38"
-        }
-      ],
-      "destination": "/product-CL703FT.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "38"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL703FT.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "39"
-        }
-      ],
-      "destination": "/product-CL803F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "39"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL803F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "40"
-        }
-      ],
-      "destination": "/product-CL903F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "40"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL903F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "41"
-        }
-      ],
-      "destination": "/product-CL605F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "41"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL605F.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "42"
-        }
-      ],
-      "destination": "/product-IKON-603ECO.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "button-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "42"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-IKON-603ECO.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "1"
-        }
-      ],
-      "destination": "/product-CL10-Ikon.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "1"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL10-Ikon.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "101"
-        }
-      ],
-      "destination": "/product-report-cover-files-CL10-Ikon.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "101"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-report-cover-files-CL10-Ikon.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "5"
-        }
-      ],
-      "destination": "/product-CL331A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "report-cover-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "5"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL331A.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "card-holders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "30"
-        }
-      ],
-      "destination": "/product-CL40K.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "card-holders.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "30"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-CL40K.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "63"
-        }
-      ],
-      "destination": "/product-display-files-1-Folder-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "63"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-display-files-1-Folder-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "60"
-        }
-      ],
-      "destination": "/product-display-files-5-Folder.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "60"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-display-files-5-Folder.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "61"
-        }
-      ],
-      "destination": "/product-Supreme-Wall-Unit-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "page",
-          "value": "display-files.html"
-        },
-        {
-          "type": "query",
-          "key": "id",
-          "value": "61"
-        },
-        {
-          "type": "query",
-          "key": "code"
-        }
-      ],
-      "destination": "/product-Supreme-Wall-Unit-A3.html",
-      "permanent": true
-    },
-    {
-      "source": "/product.html",
+      "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/product-.html",
+      "destination": "/product-mesh-zipper-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/product-zipper-bag-series-.html",
+      "destination": "/product-satin-zipper-bags.html",
+      "permanent": true
+    },
+    {
+      "source": "/product-CL1556F.html",
+      "destination": "/product-paper-board-files-CL556F.html",
+      "permanent": true
+    },
+    {
+      "source": "/product-3.html",
+      "destination": "/product-CL-RF102.html",
+      "permanent": true
+    },
+    {
+      "source": "/product-4.html",
+      "destination": "/product-CL320A.html",
+      "permanent": true
+    },
+    {
+      "source": "/product-5.html",
+      "destination": "/product-CL331A.html",
+      "permanent": true
+    },
+    {
+      "source": "/product-6.html",
+      "destination": "/product-CL341A.html",
+      "permanent": true
+    },
+    {
+      "source": "/product-7.html",
+      "destination": "/product-CL220.html",
+      "permanent": true
+    },
+    {
+      "source": "/product-8.html",
+      "destination": "/product-SP50.html",
+      "permanent": true
+    },
+    {
+      "source": "/p/buying-guide-clear-books.html",
+      "destination": "/buying-guide-clear-books.html",
+      "permanent": true
+    },
+    {
+      "source": "/p/buying-guide-report-cover-files.html",
+      "destination": "/buying-guide-report-cover-files.html",
+      "permanent": true
+    },
+    {
+      "source": "/p/comparison-report-cover-vs-clear-books.html",
+      "destination": "/comparison-report-cover-vs-clear-books.html",
+      "permanent": true
+    },
+    {
+      "source": "/p/guide-office-document-organization.html",
+      "destination": "/guide-office-document-organization.html",
+      "permanent": true
+    },
+    {
+      "source": "/p/complete-guide-to-office-filing-systems.html",
+      "destination": "/complete-guide-to-office-filing-systems.html",
+      "permanent": true
+    },
+    {
+      "source": "/p/how-to-choose-right-office-stationery.html",
+      "destination": "/how-to-choose-right-office-stationery.html",
+      "permanent": true
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL8022.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "stationery\\-products\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "71"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL8033.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "stationery\\-products\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "72"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CLE804.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "stationery\\-products\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "70"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL10.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clear\\-books\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "17"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL772.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clear\\-books\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "16"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-ICON-771.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clear\\-books\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CF10.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clear\\-books\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "19"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-ICON-600IC.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "card\\-holders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "32"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL120K.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "card\\-holders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "31"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL4406.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "55"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL4409.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "56"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL9001A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL102A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "64"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP24.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP25.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "66"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP31.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "67"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP37.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "68"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP45.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "69"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP50.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "70"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP66.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "71"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP10.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "72"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP96.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP100.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "74"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL501.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "paper\\-board\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "54"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP401-10.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "leatherite\\-executive\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "60"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP400-10.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "leatherite\\-executive\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "61"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-10-Folder-A3.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "66"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL812F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "57"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-STYLO-DC-A4.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "58"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL10A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clear\\-books\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "14"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL10F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clear\\-books\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL318A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "stationery\\-products\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL211F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "75"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL212F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL236F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "77"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL556F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "paper\\-board\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "50"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-paper-board-files-CL556F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "paper\\-board\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "51"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-paper-board-files-CL1556F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "paper\\-board\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "511"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL451A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clip\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "12"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CP131.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "leatherite\\-executive\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL813F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "44"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL1212F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "45"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL8821F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "46"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL8065F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "47"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL6016F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "48"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL6018F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "49"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL6026F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "50"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL6028F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "51"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL8057A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "52"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL8071A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "53"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL816A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "document\\-bags\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "54"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL114F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "43"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL119F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "44"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL320A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "report\\-cover\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-clear-books-CF10.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clear\\-books\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "18"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-INFO-FOLDER-A3.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "59"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-display-files-10-Folder-A3.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL310.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "report\\-cover\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL504.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "57"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL508.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "58"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-5-Folder.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-mesh-zipper-bags.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "zipper\\-bag\\-series\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "43"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL308A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "paper\\-board\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "53"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL309A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "paper\\-board\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "52"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-1-Folder-A3.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "64"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL010.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "separators\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "66"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-N5.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "separators\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "67"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-NZ.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "separators\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "68"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CLP53.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "zipper\\-bag\\-series\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "40"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL201T.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "53"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL202T.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "54"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL203B.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "55"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL204B.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "56"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CLF53.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "zipper\\-bag\\-series\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "41"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL402F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "78"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL408F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "79"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL410F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL261A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "conference\\-folders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL801.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "45"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL802.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "46"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL804F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "47"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL805F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "48"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL1000F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "49"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL1027F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "50"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL1032F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "51"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL1034F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "52"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL1041F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "53"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL1042F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "54"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL1043F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "55"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL1044F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "56"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL2000F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "57"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL2001F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "58"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL2002F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "59"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL2003F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "60"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL2004F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "61"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL2005F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "62"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL2029F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL2030F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "64"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL2401F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL2402F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "66"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL3000F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "67"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL3020F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "68"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL3021F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "69"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL3022F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "70"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL3026F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "71"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL4000F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "72"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL5000F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL209F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "74"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL421A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clip\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL-RF102.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "report\\-cover\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL220.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "report\\-cover\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL820A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clip\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "13"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL720A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clip\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "14"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL521A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clip\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL516A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clip\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "16"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-satin-zipper-bags.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "zipper\\-bag\\-series\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "42"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-SP50.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "sheet\\-protectors\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL9882.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "stationery\\-products\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "69"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL341A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "report\\-cover\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL431A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "clip\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "11"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL303.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "35"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL503A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "36"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL603F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "37"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL703FT.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "38"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL803F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "39"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL903F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "40"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL605F.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "41"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-IKON-603ECO.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "button\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "42"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL10-Ikon.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "report\\-cover\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-report-cover-files-CL10-Ikon.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "report\\-cover\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "101"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL331A.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "report\\-cover\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-CL40K.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "card\\-holders\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "30"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-display-files-1-Folder-A3.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "63"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-display-files-5-Folder.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "60"
+        }
+      ]
+    },
+    {
+      "source": "/product.html",
+      "destination": "/product-Supreme-Wall-Unit-A3.html",
+      "permanent": true,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "display\\-files\\.html"
+        },
+        {
+          "type": "query",
+          "key": "id",
+          "value": "61"
+        }
+      ]
     }
   ]
 }

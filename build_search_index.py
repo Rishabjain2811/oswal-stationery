@@ -39,10 +39,6 @@ SEARCH_JS = r"""
     return String(query || '').replace(/[^A-Za-z0-9]/g, '').toUpperCase();
   }
 
-  function normalizeKey(code) {
-    return String(code || '').replace(/[^A-Z0-9]/g, '').toUpperCase();
-  }
-
   function normalizeName(query) {
     return String(query || '')
       .toLowerCase()
@@ -55,39 +51,36 @@ SEARCH_JS = r"""
     return String(name || '').replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
   }
 
-  function search(query) {
-    var normalizedQuery = normalizeQuery(query);
-    if (!normalizedQuery) return [];
-
+  function search(query, limit) {
+    var raw = String(query || '').toLowerCase().replace(/\b(colou?rs|brand|series)\b/g, ' ').trim();
+    var words = normalizeName(raw);
+    if (!words) return [];
+    var key = normalizeQuery(words);
+    var terms = words.split(/\s+/).map(function (word) {
+      return word.length > 3 ? word.replace(/s$/, '') : word;
+    });
     var results = [];
-    for (var i = 0; i < products.length; i++) {
-      var product = products[i];
-      var searchName = product.searchName;
-      var codes = product.codes || [];
-
-      var nameMatch = searchName.indexOf(normalizedQuery) !== -1;
-      var codeMatch = false;
-      for (var j = 0; j < codes.length; j++) {
-        if (normalizeKey(codes[j]).indexOf(normalizedQuery) !== -1) {
-          codeMatch = true;
-          break;
-        }
-      }
-
-      if (nameMatch || codeMatch) {
-        var matchedCode = codeMatch ? codes[0] : null;
-        results.push({
-          productId: product.productId,
-          productName: product.productName,
-          category: product.category,
-          page: product.page,
-          matchedCode: matchedCode,
-          staticUrl: product.staticUrl
+    products.forEach(function (product) {
+      var codes = product.codes;
+      var exact = codes.find(function (code) { return code.toLowerCase() === raw; });
+      var matched = exact || codes.find(function (code) { return normalizeQuery(code) === key; })
+        || codes.find(function (code) { return normalizeQuery(code).includes(key); });
+      var name = normalizeName(product.searchName + ' ' + product.category);
+      var text = name + ' ' + normalizeName(codes.join(' '));
+      if (!matched && !normalizeQuery(name).includes(key) &&
+          !terms.every(function (term) { return text.includes(term); })) return;
+      if (!matched) {
+        matched = codes.find(function (code) {
+          return terms.includes(normalizeQuery(code).toLowerCase());
         });
       }
-    }
-
-    return results;
+      results.push(Object.assign({}, product, {
+        matchedCode: matched || null,
+        rank: exact ? 0 : matched ? 1 : product.searchName.includes(words) ? 2 : 3
+      }));
+    });
+    results.sort(function (a, b) { return a.rank - b.rank; });
+    return limit ? results.slice(0, limit) : results;
   }
 """
 
@@ -176,7 +169,7 @@ def build_registry_entries():
 
     for js_file, (page, category) in CATEGORY_FILES.items():
         if not os.path.exists(js_file):
-            continue
+            raise FileNotFoundError(js_file)
         content = open(js_file, encoding="utf-8").read()
         for product in parse_products(content):
             dedupe = (product["id"], page)
@@ -185,8 +178,8 @@ def build_registry_entries():
             seen.add(dedupe)
             try:
                 data = block_to_dict(product["block"])
-            except json.JSONDecodeError:
-                continue
+            except json.JSONDecodeError as error:
+                raise ValueError(f"Invalid product in {js_file}") from error
             data.pop("featured", None)
             
             # Get static URL from mapping
@@ -281,7 +274,7 @@ def main():
 
     for js_file, (page, category) in CATEGORY_FILES.items():
         if not os.path.exists(js_file):
-            continue
+            raise FileNotFoundError(js_file)
         content = open(js_file, encoding="utf-8").read()
         for product in parse_products(content):
             dedupe = (product["id"], page)
@@ -310,6 +303,9 @@ def main():
                 unique_codes.append(code)
 
             display_name = clean_display_name(product["name"]) or product["name"]
+            for typo, correct in [("Buisness", "Business"), ("Albumn", "Album"),
+                                  ("Seperators", "Separators"), ("Level Arch", "Lever Arch")]:
+                display_name = display_name.replace(typo, correct)
             
             # Get static URL from mapping
             key = f"{page}::{product['id']}"

@@ -947,6 +947,7 @@ function renderProductCategories() {
   }
 
   const categoriesContainer = document.getElementById('product-categories');
+  if (!categoriesContainer) return;
   categoriesContainer.innerHTML = '';
   productCategories.forEach(cat => {
     const section = document.createElement('div');
@@ -1017,12 +1018,18 @@ function addProductCardListeners(container, products) {
   });
 }
 
-// Contact form (no backend, just show thank you)
+// Let the buyer review the enquiry before sending it.
 const contactForm = document.getElementById('contact-form');
-contactForm.addEventListener('submit', function (e) {
-  e.preventDefault();
-  contactForm.innerHTML = '<p style="color:var(--cta-olive);font-weight:600;font-size:1.1rem;">Thank you for reaching out! We will get back to you soon.</p>';
-});
+if (contactForm) {
+  contactForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    const data = new FormData(contactForm);
+    const message = [data.get('name'), data.get('email'), data.get('phone'), data.get('message')]
+      .filter(Boolean).join('\n');
+    window.location.href = 'https://wa.me/919841137922?text=' + encodeURIComponent(message);
+  });
+  contactForm.style.removeProperty('display');
+}
 
 // Cart functionality for main page
 function showCartNotification(message) {
@@ -1071,9 +1078,9 @@ const navLinkElements = document.querySelectorAll('.nav-links a:not(.cart-link)'
 navLinkElements.forEach(link => {
   link.addEventListener('click', function (e) {
     const href = this.getAttribute('href');
-    if (href.startsWith('#')) {
+    if (href && href.startsWith('#') && href.length > 1) {
       e.preventDefault();
-      document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
+      document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
     }
   });
 });
@@ -1083,7 +1090,7 @@ function setActiveNavLink() {
   const links = document.querySelectorAll('.nav-links a');
   const fromTop = window.scrollY + 80;
   links.forEach(link => {
-    const section = document.querySelector(link.hash);
+    const section = link.hash ? document.getElementById(link.hash.slice(1)) : null;
     if (section && section.offsetTop <= fromTop && section.offsetTop + section.offsetHeight > fromTop) {
       link.classList.add('active');
     } else {
